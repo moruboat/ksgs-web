@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
     e.preventDefault();
 
     if (FORM_ENDPOINT.indexOf("YOUR_FORM_ID") !== -1) {
-      status.textContent = "문의 폼 연결이 아직 설정되지 않았습니다. (js/contact.js 의 FORM_ENDPOINT를 교체해주세요)";
+      status.textContent = "온라인 문의는 준비 중입니다. 전화(051-761-1345) 또는 이메일(isnam33@naver.com)로 연락 부탁드립니다.";
       status.className = "form-status error";
       return;
     }
